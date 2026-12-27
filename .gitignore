@@ -1,0 +1,21 @@
+.env
+.env.*
+!.env.example
+
+# Java
+target/
+build/
+.gradle/
+*.class
+*.log
+
+# Node
+node_modules/
+dist/
+coverage/
+
+# IDE / OS
+.idea/
+*.iml
+.vscode/
+.DS_Store
